@@ -25,7 +25,7 @@ export default async function DashboardLayout({
 
   return (
     <div className="flex min-h-svh bg-zinc-950 text-zinc-100">
-      <Sidebar displayName={displayName} />
+      <Sidebar displayName={displayName} email={user.email ?? ""} />
       <div className="flex min-h-svh flex-1 flex-col">
         <Topbar displayName={displayName} email={user.email ?? ""} />
         <main className="flex-1 overflow-x-hidden p-6">{children}</main>
